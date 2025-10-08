@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - ElectroVibe</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: linear-gradient(135deg, #ff007f, #00cfff, #ff9a00);
+      background-size: 400% 400%;
+      animation: gradientShift 10s infinite alternate;
+      color: #fff;
+      font-family: 'Poppins', sans-serif;
+      overflow-x: hidden;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: left; }
+      100% { background-position: right; }
+    }
+
+    nav {
+      background: rgba(0, 0, 0, 0.6);
+      backdrop-filter: blur(10px);
+    }
+
+    nav a.nav-link {
+      color: #fff !important;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a.nav-link:hover {
+      color: #ffea00 !important;
+    }
+
+    .contact-header {
+      text-align: center;
+      padding: 120px 20px 40px;
+    }
+
+    .contact-header h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      text-shadow: 0 0 15px rgba(255,255,255,0.8);
+    }
+
+    .contact-header p {
+      max-width: 700px;
+      margin: 15px auto 0;
+      font-size: 1.1rem;
+    }
+
+    .contact-section {
+      padding: 50px 0;
+    }
+
+    .contact-card {
+      background: rgba(255, 255, 255, 0.1);
+      border: none;
+      border-radius: 20px;
+      backdrop-filter: blur(15px);
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+      padding: 30px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .contact-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 0 30px rgba(255,255,255,0.4);
+    }
+
+    .form-control, .form-control:focus {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      color: #fff;
+    }
+
+    .form-control::placeholder {
+      color: rgba(255,255,255,0.7);
+    }
+
+    .btn-custom {
+      background: linear-gradient(90deg, #ff007f, #ffea00);
+      border: none;
+      color: #000;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .btn-custom:hover {
+      background: linear-gradient(90deg, #00cfff, #ff9a00);
+      color: #fff;
+    }
+
+    .info-card {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      padding: 25px;
+      text-align: center;
+      box-shadow: 0 0 20px rgba(255,255,255,0.2);
+    }
+
+    iframe {
+      width: 100%;
+      height: 300px;
+      border-radius: 20px;
+      border: none;
+    }
+
+    footer {
+      background: rgba(0,0,0,0.8);
+      padding: 40px 0;
+      text-align: center;
+      color: #fff;
+      margin-top: 60px;
+    }
+
+    /* Responsive for 450px */
+    @media (max-width: 450px) {
+      .contact-header h1 {
+        font-size: 2rem;
+      }
+      iframe {
+        height: 200px;
+      }
+    }
+
+    html,body{
+        overflow-x: hidden;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Voltify</a>
+      <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="products.html" class="nav-link">Products</a></li>
+          <li class="nav-item"><a href="service.html" class="nav-link">Services</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- Header -->
+  <section class="contact-header" data-aos="fade-down">
+    <h1>Get in Touch</h1>
+    <p>Have a question, need tech support, or want to partner with us? We're here to power your electronic journey with lightning-fast responses.</p>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-6" data-aos="fade-right">
+          <div class="contact-card">
+            <form>
+              <div class="mb-3">
+                <label for="name" class="form-label">Your Name</label>
+                <input type="text" id="name" class="form-control" placeholder="Enter your name">
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Your Email</label>
+                <input type="email" id="email" class="form-control" placeholder="Enter your email">
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label">Your Message</label>
+                <textarea id="message" rows="5" class="form-control" placeholder="Write your message"></textarea>
+              </div>
+              <button type="submit" class="btn btn-custom w-100">Send Message</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="col-lg-6" data-aos="fade-left">
+          <div class="info-card mb-4">
+            <h4 class="text-warning">Contact Info</h4>
+            <p><strong>Address:</strong> 123 Neon Avenue, Tech City, India</p>
+            <p><strong>Phone:</strong> +91 98765 43210</p>
+            <p><strong>Email:</strong> support@voltify.com</p>
+          </div>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.1830486347024!2d-122.4194151846805!3d37.774929779759246!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808581533e08c4a3%3A0x8e37a3e6f89d67a8!2sTech%20Hub!5e0!3m2!1sen!2sin!4v1695000000000" allowfullscreen=""></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- Footer -->
+  <div class="footer">
+    <p>&copy; 2025 Voltify Electronics. All Rights Reserved ⚡</p>
+  </div>
+
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      easing: 'ease-in-out',
+      once: true
+    });
+  </script>
+
+</body>
+</html>

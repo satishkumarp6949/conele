@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services - ElectroVibe</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: linear-gradient(135deg, #ff007f, #00cfff, #ff9a00);
+      background-size: 400% 400%;
+      animation: gradientShift 10s infinite alternate;
+      color: #fff;
+      font-family: 'Poppins', sans-serif;
+      overflow-x: hidden;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: left; }
+      100% { background-position: right; }
+    }
+
+    nav {
+      background: rgba(0, 0, 0, 0.6);
+      backdrop-filter: blur(10px);
+    }
+
+    nav a.nav-link {
+      color: #fff !important;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a.nav-link:hover {
+      color: #ffea00 !important;
+    }
+
+    .services-header {
+      text-align: center;
+      padding: 120px 20px 60px;
+    }
+
+    .services-header h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      text-shadow: 0 0 15px rgba(255,255,255,0.8);
+    }
+
+    .services-header p {
+      max-width: 700px;
+      margin: 15px auto 0;
+      font-size: 1.1rem;
+    }
+
+    .service-card {
+      background: rgba(255, 255, 255, 0.1);
+      border: none;
+      border-radius: 20px;
+      box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+      transition: transform 0.4s, box-shadow 0.4s;
+      overflow: hidden;
+      backdrop-filter: blur(15px);
+    }
+
+    .service-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 30px rgba(255,255,255,0.4);
+    }
+
+    .service-card img {
+      height: 250px;
+      object-fit: cover;
+      border-bottom: 2px solid rgba(255,255,255,0.3);
+    }
+
+    .service-card .card-body {
+      padding: 1.5rem;
+    }
+
+     .footer {
+      background: rgba(0,0,0,0.6);
+      padding: 30px 0;
+      text-align: center;
+      color: #fff;
+    }
+
+    footer p {
+      margin: 0;
+      font-size: 0.9rem;
+    }
+ html,body{
+        overflow-x: hidden;
+    }
+    /* Responsive for 450px */
+    @media (max-width: 450px) {
+      .services-header h1 {
+        font-size: 2rem;
+      }
+      .service-card img {
+        height: 180px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Voltify</a>
+      <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="products.html" class="nav-link">Products</a></li>
+          <li class="nav-item"><a href="service.html" class="nav-link">Services</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- Header -->
+  <section class="services-header" data-aos="fade-down">
+    <h1>Our Premium Services</h1>
+    <p>From repairs to installations and smart home setups, we power your electronic experience with style, precision, and speed.</p>
+  </section>
+
+  <!-- Services Section -->
+  <section class="container py-5">
+    <div class="row g-4">
+      <div class="col-md-4" data-aos="zoom-in">
+        <div class="card service-card">
+          <img src="images/tv.jpg" class="card-img-top" alt="Repair Services">
+          <div class="card-body">
+            <h5 class="card-title text-warning">Device Repair</h5>
+            <p>We fix everything from phones and TVs to gaming consoles and sound systems with top-quality components and expert care.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+        <div class="card service-card">
+          <img src="images/instal.jpg" class="card-img-top" alt="Installation Services">
+          <div class="card-body">
+            <h5 class="card-title text-info">Home Installation</h5>
+            <p>Our experts handle full installations — TVs, audio systems, and home automation setups, customized to your needs.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+        <div class="card service-card">
+          <img src="images/blie.jpg" class="card-img-top" alt="Smart Home">
+          <div class="card-body">
+            <h5 class="card-title text-success">Smart Home Setup</h5>
+            <p>Transform your home into a smart hub with IoT devices, voice assistants, and seamless automation systems.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="300">
+        <div class="card service-card">
+          <img src="images/rvd.jpg" class="card-img-top" alt="Custom Build">
+          <div class="card-body">
+            <h5 class="card-title text-danger">Custom PC Builds</h5>
+            <p>We design and assemble high-performance PCs for gaming, editing, and productivity — tailor-made to your specs.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="400">
+        <div class="card service-card">
+          <img src="images/up.jpg" class="card-img-top" alt="Upgrade">
+          <div class="card-body">
+            <h5 class="card-title text-primary">Upgrades & Optimization</h5>
+            <p>Boost your gadgets’ speed and performance with our upgrade and optimization service for all major brands.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="500">
+        <div class="card service-card">
+          <img src="images/24-support.webp" class="card-img-top" alt="Support">
+          <div class="card-body">
+            <h5 class="card-title text-light">24/7 Tech Support</h5>
+            <p>Round-the-clock technical assistance from certified professionals for all your devices and software needs.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <!-- Footer -->
+  <div class="footer">
+    <p>&copy; 2025 Voltify Electronics. All Rights Reserved ⚡</p>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      easing: 'ease-in-out',
+      once: true
+    });
+  </script>
+
+</body>
+</html>

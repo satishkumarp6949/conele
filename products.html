@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voltify Electronics | Products</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #00ffcc, #ff0080, #ff8c00);
+      background-size: 400% 400%;
+      animation: neonShift 10s infinite alternate;
+      color: #fff;
+      overflow-x: hidden;
+    }
+    @keyframes neonShift {
+      0% { background-position: left top; }
+      100% { background-position: right bottom; }
+    }
+
+    .navbar {
+      background: rgba(0, 0, 0, 0.5);
+      backdrop-filter: blur(10px);
+    }
+    .navbar-brand {
+      font-weight: 700;
+      color: #fff;
+    }
+    .nav-link {
+      color: #fff !important;
+      font-weight: 500;
+    }
+
+    .page-header {
+      text-align: center;
+      padding: 120px 20px 60px;
+      background: rgba(0, 0, 0, 0.3);
+      text-shadow: 0 0 15px #fff;
+    }
+    .page-header h1 {
+      font-size: 3rem;
+      font-weight: 800;
+    }
+
+    .filter-bar {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(12px);
+      border-radius: 15px;
+      padding: 20px;
+      margin-bottom: 40px;
+    }
+
+    .product-card {
+      background: rgba(255, 255, 255, 0.1);
+      border: none;
+      border-radius: 15px;
+      color: #fff;
+      backdrop-filter: blur(10px);
+      transition: all 0.3s ease;
+      text-align: center;
+    }
+    .product-card:hover {
+      transform: translateY(-10px) scale(1.05);
+      box-shadow: 0 0 20px #fff;
+    }
+
+    .product-card img {
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .footer {
+      background: rgba(0,0,0,0.6);
+      padding: 30px 0;
+      text-align: center;
+      color: #fff;
+    }
+     html,body{
+        overflow-x: hidden;
+    }
+
+    /* Mobile (450px) */
+    @media (max-width: 450px) {
+      .page-header h1 { font-size: 2rem; }
+      .filter-bar { padding: 10px; }
+    }
+    .product-card img {
+  width: 100%;
+  height: 220px; /* adjust this height as you prefer */
+  object-fit: cover;
+  border-radius: 15px;
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.product-card:hover img {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(255,255,255,0.4);
+}
+
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Voltify</a>
+      <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="products.html" class="nav-link">Products</a></li>
+          <li class="nav-item"><a href="service.html" class="nav-link">Services</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header class="page-header" data-aos="zoom-in">
+    <h1>Explore Our Electric Products ⚡</h1>
+    <p class="lead">Charge your lifestyle with the latest innovations and style.</p>
+  </header>
+
+  <!-- Filter Bar -->
+  <div class="container">
+    <div class="filter-bar" data-aos="fade-up">
+      <div class="row g-2 align-items-center">
+        <div class="col-md-4">
+          <input type="text" id="searchBox" class="form-control" placeholder="Search products...">
+        </div>
+        <div class="col-md-4">
+          <select id="categorySelect" class="form-select">
+            <option value="all">All Categories</option>
+            <option value="laptops">Laptops</option>
+            <option value="audio">Audio</option>
+            <option value="wearables">Wearables</option>
+            <option value="accessories">Accessories</option>
+          </select>
+        </div>
+        <div class="col-md-4 text-center text-md-end">
+          <button class="btn btn-light" onclick="filterProducts()">Apply Filters</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Products Grid -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4" id="productGrid">
+        <div class="col-md-3 product-item" data-category="laptops" data-aos="zoom-in">
+          <div class="card product-card p-3">
+            <img src="images/lap.jpg" class="img-fluid" alt="">
+            <h5>Laptop X200</h5>
+            <p>Power-packed performance.</p>
+          </div>
+        </div>
+        <div class="col-md-3 product-item" data-category="audio" data-aos="zoom-in" data-aos-delay="100">
+          <div class="card product-card p-3">
+            <img src="images/beats.jpg" class="img-fluid" alt="">
+            <h5>ThunderBeats Pro</h5>
+            <p>Crystal-clear sound.</p>
+          </div>
+        </div>
+        <div class="col-md-3 product-item" data-category="wearables" data-aos="zoom-in" data-aos-delay="200">
+          <div class="card product-card p-3">
+            <img src="images/smart.jpg" class="img-fluid" alt="">
+            <h5>Pulse Smartwatch</h5>
+            <p>Track your power every day.</p>
+          </div>
+        </div>
+        <div class="col-md-3 product-item" data-category="accessories" data-aos="zoom-in" data-aos-delay="300">
+          <div class="card product-card p-3">
+            <img src="images/charger.jpg" class="img-fluid" alt="">
+            <h5>Voltify Charger</h5>
+            <p>Charge faster, stay longer.</p>
+          </div>
+        </div>
+        <div class="col-md-3 product-item" data-category="audio" data-aos="zoom-in" data-aos-delay="400">
+          <div class="card product-card p-3">
+            <img src="images/boompods-headpods-anc-black.jpg" class="img-fluid" alt="">
+            <h5>BoomPods Max</h5>
+            <p>Wireless sound explosion.</p>
+          </div>
+        </div>
+        <div class="col-md-3 product-item" data-category="laptops" data-aos="zoom-in" data-aos-delay="500">
+          <div class="card product-card p-3">
+            <img src="images/air.jpg" class="img-fluid" alt="">
+            <h5>VoltBook Air</h5>
+            <p>Lightweight power machine.</p>
+          </div>
+        </div>
+        <div class="col-md-3 product-item" data-category="wearables" data-aos="zoom-in" data-aos-delay="600">
+          <div class="card product-card p-3">
+            <img src="images/red.jfif" class="img-fluid" alt="">
+            <h5>ColorBand Fit</h5>
+            <p>Style meets fitness.</p>
+          </div>
+        </div>
+        <div class="col-md-3 product-item" data-category="accessories" data-aos="zoom-in" data-aos-delay="700">
+          <div class="card product-card p-3">
+            <img src="images/power.jpg" class="img-fluid" alt="">
+            <h5>Neon Powerbank</h5>
+            <p>Energy that glows.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div class="footer">
+    <p>&copy; 2025 Voltify Electronics. All Rights Reserved ⚡</p>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      AOS.init({ duration: 900, easing: "ease-in-out", once: true });
+    });
+
+    function filterProducts() {
+      const searchText = document.getElementById('searchBox').value.toLowerCase();
+      const category = document.getElementById('categorySelect').value;
+      const items = document.querySelectorAll('.product-item');
+
+      items.forEach(item => {
+        const name = item.querySelector('h5').textContent.toLowerCase();
+        const matchSearch = name.includes(searchText);
+        const matchCategory = category === 'all' || item.dataset.category === category;
+
+        if (matchSearch && matchCategory) {
+          item.style.display = '';
+        } else {
+          item.style.display = 'none';
+        }
+      });
+    }
+  </script>
+</body>
+</html>
